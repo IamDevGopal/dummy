@@ -1,0 +1,59 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+/auth.json
+/storage/*.key
+
+# Dependencies
+/node_modules/
+/vendor/
+
+# Build artifacts
+/public/build/
+/public/hot
+/public/storage
+/bootstrap/cache/*.php
+/bootstrap/cache/*.json
+
+# Runtime files
+*.log
+/npm-debug.log*
+/yarn-debug.log*
+/yarn-error.log*
+/pnpm-debug.log*
+/storage/logs/*.log
+/storage/pail/
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+
+# Test / tooling cache
+.phpunit.result.cache
+/.phpunit.cache/
+/.pint.cache
+/.phpactor.json
+/.phpstan.cache/
+/.rector.cache/
+/.eslintcache
+
+# AI / editor local config
+/.codex/
+/.cursor/
+/.idea/
+/.nova/
+/.vscode/
+/.zed/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local helper files
+_ide_helper.php
+_ide_helper_models.php
+.phpstorm.meta.php
+Homestead.json
+Homestead.yaml
